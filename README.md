@@ -29,6 +29,19 @@ Raspberry Pi + WeAct Studio 2.9inch e-Paper Module で動作する時計アプ�
 
 赤レイヤーは使用せず、黒白のみの Fast モードで動作します。
 
+### 結線（Raspberry Pi GPIO ↔ e-Paper Module）
+
+| e-Paper | 機能 | RPi ピン | GPIO |
+|---|---|---|---|
+| VCC | 電源 3.3V | 1 | 3.3V |
+| GND | グランド | 6 | GND |
+| DIN | SPI MOSI | 19 | GPIO10 |
+| CLK | SPI SCLK | 23 | GPIO11 |
+| CS | SPI CE0 | 24 | GPIO8 |
+| DC | データ/コマンド | 22 | GPIO25 |
+| RST | リセット | 11 | GPIO17 |
+| BUSY | ビジー | 18 | GPIO24 |
+
 ## セットアップ
 
 ### 1. SPI を有効化
